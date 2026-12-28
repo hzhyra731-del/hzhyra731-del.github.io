@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+
+Sitemap: https://hzhyra731-del.github.io/sitemap.xml
